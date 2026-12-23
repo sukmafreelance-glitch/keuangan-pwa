@@ -886,7 +886,7 @@
       document.getElementById('tx-form').reset();
       document.getElementById('f-row').value = '';
       document.getElementById('f-admin').value = '0';
-      document.getElementById('f-tanggal').value = IS_GAS_ENV ? new Date().toISOString().slice(0, 10) : '2026-12-23';
+      document.getElementById('f-tanggal').value = new Date().toISOString().slice(0, 10);
       document.getElementById('form-title').textContent = 'Catat Transaksi Baru';
       document.getElementById('btn-submit-tx').textContent = 'Simpan Transaksi';
       document.getElementById('btn-cancel-edit').classList.add('hidden');
